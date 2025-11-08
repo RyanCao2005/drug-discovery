@@ -1,0 +1,6 @@
+*.csv
+*.env
+/env
+/data
+/sandbox
+/__pycache__
